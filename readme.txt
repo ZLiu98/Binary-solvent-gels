@@ -1,0 +1,3 @@
+Reference implementation: This repository provides an independent numerical implementation of the constitutive model in Ma, J., Jia, Z., & Qu, S. (2020). A constitutive model for binary-solvent gels. Journal of Applied Mechanics, 87(8), 081010.
+Disclaimer: This code is independently developed and is not affiliated with or endorsed by the original authors or publisher.
+Citation: Ma, J., Jia, Z., & Qu, S. (2020). A constitutive model for binary-solvent gels. Journal of Applied Mechanics, 87(8), 081010.
